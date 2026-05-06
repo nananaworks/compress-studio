@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx --no-install next --version)",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\(JSON.stringify\\(p.dependencies,null,2\\)\\)\")",
+      "Bash(npx next *)",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\(p.dependencies.sharp || 'not found'\\)\")",
+      "Bash(curl -s -o /dev/null -w \"GET /: %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"GET /api/compress: %{http_code}\\\\n\" http://localhost:3000/api/compress)",
+      "Bash(curl -s -X POST http://localhost:3000/api/compress -w \"\\\\nPOST empty: %{http_code}\\\\n\")"
+    ]
+  }
+}
